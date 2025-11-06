@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>EX14 — Range com output → Binding automático</title>
+    </head>
+    <body>
+        <h1>EX14 — Range com output → Binding automático</h1>
+
+        <form oninput="o14.value=vol14.value">
+            <input id="vol14" type="range" min="0" max="100" value="50">
+            <output id="o14" for="vol14">50</output>
+        </form>
+
+        <script src="ex14.js"></script>
+    </body>
+</html>

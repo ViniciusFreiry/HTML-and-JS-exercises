@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>EX13 — Output associado → Soma com "for"</title>
+    </head>
+    <body>
+        <h1>EX13 — Output associado → Soma com "for"</h1>
+
+        <form oninput="s13.value=Number(a13.value||0)+Number(b13.value||0)">
+            <input id="a13" type="number" value="0">
+            <input id="b13" type="number" value="0">
+            <output id="s13" for="a13 b13">0</output>
+        </form>
+
+        <script src="ex13.js"></script>
+    </body>
+</html>
